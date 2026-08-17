@@ -1,0 +1,18 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Sistema operativo
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
